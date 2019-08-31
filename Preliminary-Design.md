@@ -6,3 +6,4 @@ At the moment, the best software GUIs are implemented as some form of a web appl
 # Communication
 The first problem we will need solve is the interfacing between Ruby code to JavaScript code so that we can **create**, **update**, or **destroy** content within our web application. For starters, the communication can be done using WebSockets where the WebSocket server is implementing using Ruby, and the WebSocket client is implemented using JavaScript. Below is rough design on how this can be done:
 
+![](https://github.com/rizwan146/crimson/blob/master/doc/images/prelim-ruby-js-comms.png)
