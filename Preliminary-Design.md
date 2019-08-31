@@ -41,3 +41,17 @@ We will need to come up with our own protocol between the ClientInteractor and S
     action: "destroy"
 }
 ```
+
+The ServerInteractor will delegate the creation of the DOM Element to the Creator class, if the message contains a "create" action, and similarly delegate the "update" action to the Updater class, and "destroy" action to the Destroyer class.
+
+## Object Creation (Ruby side)
+
+## Object Creation (JavaScript side)
+
+## Object Updating (Ruby side)
+
+## Object Updating (JavaScript side)
+
+## Object Destroying (Ruby side)
+
+## Object Destroying (JavaScript side)
