@@ -2,4 +2,5 @@
 - Basic Grid/Table/Horizontal/Vertical etc. layouts to position widgets.
 - Theming support
 - Database notification support
+- Webview support (Ambitious)
 - Use 3rd party JS libraries, like Bootstrap, to achieve responsive layouts. (Ambitious)
