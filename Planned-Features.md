@@ -1,4 +1,4 @@
-- CSS styling support
+- CSS styling support using CSSOM (more high tech than current inline styles).
 - Basic Grid/Table/Horizontal/Vertical etc. layouts to position widgets.
 - Theming support
 - Database notification support
